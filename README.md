@@ -82,6 +82,7 @@ GET /api/courses/{id}
 ```
 
 **Exemplo:**
+
 ```
 GET /api/courses/1
 ```
@@ -113,6 +114,7 @@ GET /api/courses/category/{categoria}
 ```
 
 **Exemplo:**
+
 ```
 GET /api/courses/category/Tecnologia
 ```
@@ -138,17 +140,41 @@ GET /api/courses/category/Tecnologia
 - PHP 8.0 ou superior
 - Servidor Apache (ou servidor PHP embutido)
 
-### Opção 1: Servidor PHP Embutido
+### Opção 1: Servidor PHP Embutido (Recomendado para Desenvolvimento)
+
+Esta é a forma mais simples e rápida para testar a API localmente:
 
 ```bash
+# Navegue até a pasta do projeto
 cd Projeto-Povo-Backend
+
+# Inicie o servidor PHP embutido na porta 8000
 php -S localhost:8000
 ```
 
-### Opção 2: Apache/XAMPP
+**Após iniciar o servidor:**
 
-1. Copie a pasta `Projeto-Povo-Backend` para o diretório do seu servidor web
-2. Acesse: `http://localhost/Projeto-Povo-Backend/api/courses`
+- A API estará disponível em: `http://localhost:8000`
+- Teste acessando: `http://localhost:8000/api/courses`
+- Para parar o servidor, pressione `Ctrl+C` no terminal
+
+### Opção 2: Apache/XAMPP (Para Produção)
+
+Se você já tem o XAMPP ou Apache instalado:
+
+1. **Copie o projeto** para o diretório do seu servidor web:
+
+   - XAMPP: `C:\xampp\htdocs\`
+   - Apache: `/var/www/html/` (Linux) ou `C:\Apache\htdocs\` (Windows)
+
+2. **Acesse a API** através do seu servidor:
+   - XAMPP: `http://localhost/Projeto-Povo-Backend/api/courses`
+   - Apache: `http://localhost/Projeto-Povo-Backend/api/courses`
+
+**Vantagens de cada opção:**
+
+- **PHP Embutido**: Mais simples, não precisa configurar Apache
+- **Apache/XAMPP**: Mais próximo do ambiente de produção, suporte a .htaccess
 
 ## 📊 Dados Mockados
 
