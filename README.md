@@ -75,6 +75,62 @@ GET /api/courses/featured
 }
 ```
 
+### 3. Curso por ID
+
+```
+GET /api/courses/{id}
+```
+
+**Exemplo:**
+```
+GET /api/courses/1
+```
+
+**Resposta:**
+
+```json
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "title": "Administração",
+    "description": "Curso completo de Administração...",
+    "duration": "4 anos",
+    "category": "Gestão",
+    "image": "https://...",
+    "featured": true,
+    "price": "R$ 450,00/mês",
+    "modality": "Presencial"
+  },
+  "message": "Curso encontrado com sucesso"
+}
+```
+
+### 4. Cursos por Categoria
+
+```
+GET /api/courses/category/{categoria}
+```
+
+**Exemplo:**
+```
+GET /api/courses/category/Tecnologia
+```
+
+**Resposta:**
+
+```json
+{
+  "success": true,
+  "data": [
+    // Cursos da categoria especificada
+  ],
+  "category": "Tecnologia",
+  "total": 1,
+  "message": "Cursos da categoria carregados com sucesso"
+}
+```
+
 ## 🛠️ Instalação e Execução
 
 ### Pré-requisitos
@@ -147,12 +203,20 @@ curl http://localhost:8000/api/courses
 
 # Cursos em destaque
 curl http://localhost:8000/api/courses/featured
+
+# Curso específico por ID
+curl http://localhost:8000/api/courses/1
+
+# Cursos por categoria
+curl http://localhost:8000/api/courses/category/Tecnologia
 ```
 
 ### Com Postman/Insomnia:
 
 - **GET** `http://localhost:8000/api/courses`
 - **GET** `http://localhost:8000/api/courses/featured`
+- **GET** `http://localhost:8000/api/courses/1`
+- **GET** `http://localhost:8000/api/courses/category/Tecnologia`
 
 ## 📝 Códigos de Status HTTP
 
